@@ -20,8 +20,6 @@ jobs:
           outputs: |
             dist/snake.svg?color_snake=#00a86b&color_dots=#ebedf0,#9be9c5,#4fd99b,#00b872,#007a4c
             dist/snake-dark.svg?color_snake=#00e58f&color_dots=#0d1512,#0b4a33,#0f7a52,#00b872,#00e58f
-      - name: Remove the progress bar under the grid
-        run: sudo sed -i -E 's/<rect class="u u[0-9]+"[^>]*\/>//g' dist/*.svg
       - uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
