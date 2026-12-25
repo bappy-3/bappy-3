@@ -29,8 +29,6 @@
 <a href="https://pypi.org/project/ReportAnalysis/"><img src="./assets/p-report.svg" width="49%" alt="ReportAnalysis: pip install ReportAnalysis"/></a>
 <a href="https://pypi.org/project/SoundGraph/"><img src="./assets/p-sound.svg" width="49%" alt="SoundGraph: pip install SoundGraph"/></a>
 
-Source: [ReportAnalysis](https://github.com/bappy-3/ReportAnalysis) · [SoundGraph](https://github.com/bappy-3/sound-graph)
-
 <br/>
 
 <img src="./assets/h-snake.svg" width="100%" alt="Contributions"/>
