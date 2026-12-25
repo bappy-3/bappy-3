@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Al Mustafiz, Researcher in machine learning and open source developer, CSE at North South University"/>
+<img src="./assets/hero.svg" width="100%" alt="Al Mustafiz Bappy, Researcher in machine learning and open source developer, CSE at North South University"/>
 
 <br/><br/>
 
