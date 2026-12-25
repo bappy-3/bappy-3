@@ -40,7 +40,7 @@
 
 <br/><br/>
 
-<a href="https://www.researchgate.net/profile/Al-Mustafiz-Bappy"><img src="./assets/t-awards.svg" width="100%" alt="Achievements: 2025 physics conference paper, VisionX 2025 finalist, Kibo RPC 2024 4th nationally, 2019 science week 1st runner-up, CERN Beamline for Schools, Asian Try Zero-G, Bangladesh Mathematical Olympiad academic team"/></a>
+<a href="https://www.researchgate.net/profile/Al-Mustafiz-Bappy"><img src="./assets/awards-v2.svg" width="100%" alt="Achievements: 2025 physics conference paper, VisionX 2025 finalist, Kibo RPC 2024 4th nationally, 2019 science week 1st runner-up, CERN Beamline for Schools, Asian Try Zero-G, Bangladesh Mathematical Olympiad academic team"/></a>
 
 <br/><br/>
 
