@@ -40,14 +40,13 @@
 
 <br/><br/>
 
-<img src="./assets/h-projects.svg" width="100%" alt="Projects"/>
+<img src="./assets/h-achievements.svg" width="100%" alt="Achievements"/>
 
-<a href="https://github.com/bappy-3/femur"><img src="./assets/b-femur.svg" width="49%" alt="Femur: physiotherapy center website"/></a>
-<a href="https://github.com/bappy-3/GoEssay"><img src="./assets/b-goessay.svg" width="49%" alt="GoEssay: AI help for admission essays"/></a>
-<a href="https://github.com/bappy-3/TeachAI"><img src="./assets/b-teachai.svg" width="49%" alt="TeachAI: AI study curricula"/></a>
-<a href="https://github.com/bappy-3/ml-buddy"><img src="./assets/b-mlbuddy.svg" width="49%" alt="ML Buddy: machine learning path"/></a>
-<a href="https://github.com/bappy-3/NSU-CCMS"><img src="./assets/b-ccms.svg" width="49%" alt="NSU CCMS: cricket club management"/></a>
-<a href="https://github.com/bappy-3/TalkGPT"><img src="./assets/b-talkgpt.svg" width="49%" alt="TalkGPT: audio ChatGPT for visually impaired users"/></a>
+<a href="https://www.researchgate.net/publication/398807584_Multi-Task_Machine_Learning_for_Accelerated_Prediction_of_Band_Gap_and_Formation_Energy"><img src="./assets/a-physics.svg" width="100%" alt="2025 conference paper, co-author: Multi-Task Machine Learning for Accelerated Prediction of Band Gap and Formation Energy"/></a>
+<a href="https://www.researchgate.net/publication/385662237_Customization_of_proton-bremsstrahlung_using_the_effects_of_target_element%27s_nucleus_and_external_magnetic_field"><img src="./assets/a-cern.svg" width="100%" alt="CERN Beamline for Schools submission on proton-bremsstrahlung"/></a>
+<a href="https://www.researchgate.net/publication/389103775_Biodegradable_Material_Behavior_in_Microgravity"><img src="./assets/a-zerog.svg" width="100%" alt="Asian Try Zero-G: biodegradable material behavior in microgravity"/></a>
+<a href="https://www.researchgate.net/publication/380910675_Wireless_Power_Transfer_for_Neon_Bulb_Applications"><img src="./assets/a-power.svg" width="100%" alt="1st Runner-up, National Science and Technology Week 2019: wireless power transfer"/></a>
+<img src="./assets/t-awards.svg" width="100%" alt="Awards: VisionX 2025 finalist, Kibo RPC 2024 4th nationally, debate champion 2019, merit scholarships"/>
 
 <br/><br/>
 
