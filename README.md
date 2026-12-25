@@ -1,46 +1,89 @@
-# Hi, I'm Al Mustafiz 👋
+<table width="100%" border="0">
+<tr>
+<td width="60%" valign="middle">
 
-**Co-founder & CEO at [ZeroDevs](https://github.com/ZeroDevsLtd) · Researcher · CS at North South University**
+# Al Mustafiz
 
-I love exploring problems with mathematics, then turning the answers into software people can use.
+### Researcher · Machine Learning · Open Source Developer
 
-[![Website](https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=googlechrome&logoColor=white)](https://almustafizbappy.zerodevs.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://linkedin.com/in/al-mustafiz-bappy)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Al-Mustafiz)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@almustafizbappy)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/almustafizbappy)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:al.mustafiz@zerodevs.com)
+I explore problems with mathematics, study them with machine learning, and publish the tools I build along the way.
 
-## 🔬 Research & Machine Learning
+Computer Science and Engineering, North South University
 
-| Project | What it is |
+<a href="https://www.researchgate.net/profile/Al-Mustafiz-Bappy"><img src="https://cdn.simpleicons.org/researchgate/00CCBB" width="24" height="24" alt="ResearchGate"/></a>
+&nbsp;&nbsp;
+<a href="https://pypi.org/user/bappy3/"><img src="https://cdn.simpleicons.org/pypi/3775A9" width="24" height="24" alt="PyPI"/></a>
+&nbsp;&nbsp;
+<a href="https://linkedin.com/in/al-mustafiz-bappy"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="24" height="24" alt="LinkedIn"/></a>
+&nbsp;&nbsp;
+<a href="https://medium.com/@almustafizbappy"><img src="https://cdn.simpleicons.org/medium/888888" width="24" height="24" alt="Medium"/></a>
+&nbsp;&nbsp;
+<a href="https://x.com/almustafizbappy"><img src="https://cdn.simpleicons.org/x/888888" width="24" height="24" alt="X"/></a>
+
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://raw.githubusercontent.com/bappy-3/bappy-3/main/photo.jpg" width="260" alt="Al Mustafiz"/>
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🔬 Research
+
+| Work | Focus |
 | --- | --- |
-| [PINN vs. data-driven networks](https://github.com/bappy-3/pinn-ddnn-schrodinger-eqn-code) | Comparing physics-informed and data-driven neural networks for predicting electronic properties on the 1D Schrödinger equation |
+| [Physics-Informed vs. Data-Driven Neural Networks](https://github.com/bappy-3/pinn-ddnn-schrodinger-eqn-code) | A systematic comparison for predicting electronic properties, with the 1D Schrödinger equation as a case study |
 | [Multi-Class IoT Attack Detection](https://github.com/bappy-3/Multi-Class-IoT-Attack-Detection) | Machine learning on the RT-IoT2022 dataset |
 | [Security Risk Scoring](https://github.com/bappy-3/security-risk-score) | A risk scoring framework for financial audit systems |
-| [BTC Live Prediction](https://github.com/bappy-3/btc-live-prediction) | Predicts the Bitcoin price 10 seconds ahead, updating every second |
 
-## 🚀 Things I've Built
+More on [ResearchGate](https://www.researchgate.net/profile/Al-Mustafiz-Bappy).
 
-| Project | What it is | Live |
+---
+
+## 📦 Open Source Python Packages
+
+| Package | What it does | Install |
 | --- | --- | --- |
-| [Femur](https://github.com/bappy-3/femur) | Website for Femur Physiotherapy & Wellness Center | [femurphysio.com](https://femurphysio.com) |
-| [GoEssay](https://github.com/bappy-3/GoEssay) | AI help for students polishing US admission essays | [Visit](https://goessay.vercel.app) |
-| [TeachAI](https://github.com/bappy-3/TeachAI) | Builds personalized study curricula with AI | [Visit](https://teachai-six.vercel.app) |
-| [ML Buddy](https://github.com/bappy-3/ml-buddy) | A complete machine learning path | [Visit](https://mymlbuddy.vercel.app) |
-| [NSU CCMS](https://github.com/bappy-3/NSU-CCMS) | Cricket club management system | [Visit](https://nsu-ccms.vercel.app) |
-| [TalkGPT](https://github.com/bappy-3/TalkGPT) | Voice version of ChatGPT for visually impaired users | |
+| [**ReportAnalysis**](https://pypi.org/project/ReportAnalysis/)<br/>[source](https://github.com/bappy-3/ReportAnalysis) | Report analysis: sentiment, readability, keywords, summaries, named entities and more | `pip install ReportAnalysis` |
+| [**SoundGraph**](https://pypi.org/project/SoundGraph/)<br/>[source](https://github.com/bappy-3/sound-graph) | Real-time audio waveform visualizer with voice-command stop | `pip install SoundGraph` |
 
-## 🤖 Robotics
+---
 
-Code from the **Kibo Robot Programming Challenge** with Team Void Pointer: [KRPC 5](https://github.com/bappy-3/krpc-5) · [KRPC 6](https://github.com/bappy-3/KRPC-6)
+## 🐍 Contribution Snake
 
-## 🛠️ Languages
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bappy-3/bappy-3/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/bappy-3/bappy-3/output/snake.svg" width="100%" alt="Contribution snake"/>
+</picture>
+</div>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+<table>
+  <tr>
+    <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api?username=bappy-3&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/></td>
+    <td width="50%" align="center"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bappy-3&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/></td>
+  </tr>
+  <tr>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=bappy-3&theme=github_dark" width="100%" alt="Most used languages"/></td>
+    <td width="50%" align="center"><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=bappy-3&theme=github_dark" width="100%" alt="Repository languages"/></td>
+  </tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=bappy-3&theme=tokyonight&hide_border=true" width="70%" alt="GitHub streak"/>
+</div>
+
+---
+
+<div align="center">
+
+*Question, model, test, share.*
+
+</div>
